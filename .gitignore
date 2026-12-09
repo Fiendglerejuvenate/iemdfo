@@ -1,0 +1,31 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Vim swap files
+*~
+*.swp
+*.swo
+
+# OS Artifacts
+.DS_Store
+
+# Artifacts
+build
+node_modules
+
+# VSCode
+.vscode
+.history
+
+# JetBrains
+.idea
+
+# nyc/code coverage
+.nyc_output
+.karma_output
+coverage
+
+# Lerna
+/lerna-debug.log
+
+# verdaccio
+storage
+/verdaccio/.npx
