@@ -22,7 +22,7 @@
     "@aws-crypto/random-source-browser": "file:../random-source-browser",
     "@aws-crypto/random-source-node": "file:../random-source-node",
     "@aws-sdk/types": "~3.413.0",
-    "tslib": "~2.6.2"
+    "tslib": "~2.9.1"
   },
   "browser": {
     "@aws/crypto-random-source-node": false
